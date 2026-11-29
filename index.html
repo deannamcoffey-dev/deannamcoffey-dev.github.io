@@ -522,131 +522,26 @@ section {
       margin-bottom: 12px;
     }
 
-    /* =========================================
-       FREE AUTOMATION CHECKLIST
-    ========================================= */
+    /* AUTOMATION SAVINGS CALCULATOR */
+    .savings-section { background: var(--forest); color: var(--white); text-align: center; }
+    .savings-wrap { max-width: 900px; margin: auto; }
+    .savings-label { color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: 2px; margin-bottom: 16px; }
+    .savings-section h2 { color: var(--white); font-size: clamp(32px, 5vw, 46px); line-height: 1.2; margin-bottom: 18px; }
+    .savings-section p { color: var(--cloud); }
+    .savings-fields, .savings-results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 30px 0; }
+    .savings-field { text-align: left; min-width: 0; }
+    .savings-field label { display: block; font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+    .savings-field output { color: var(--gold); font-weight: 700; }
+    .savings-field input { display: block; width: 100%; accent-color: var(--gold); min-height: 32px; cursor: pointer; }
+    .savings-field input:focus-visible, .savings-section a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+    .savings-result { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); border-radius: 12px; padding: 22px 12px; }
+    .savings-result strong { display: block; color: var(--gold); font-size: clamp(24px, 4vw, 36px); overflow-wrap: anywhere; }
+    .savings-result span { font-size: 14px; }
+    .savings-section .button { background: var(--gold); color: var(--forest); border-color: var(--gold); margin: 24px 0 16px; }
+    .savings-section .button:hover { background: var(--white); }
+    .savings-section .savings-note { font-size: 12px; max-width: 760px; margin: auto; }
+    @media (max-width: 650px) { .savings-fields { grid-template-columns: 1fr; } .savings-results { gap: 10px; } }
 
-    .checklist-section {
-      background: var(--forest);
-      padding: 80px 8%;
-    }
-
-    .checklist-container {
-      max-width: 900px;
-      margin: 0 auto;
-      text-align: center;
-    }
-
-    .checklist-label {
-      display: inline-block;
-      color: var(--gold);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      margin-bottom: 16px;
-    }
-
-    .checklist-section h2 {
-      font-family: 'Playfair Display', Georgia, serif;
-      color: var(--white);
-      font-size: clamp(32px, 5vw, 46px);
-      line-height: 1.2;
-      margin-bottom: 18px;
-    }
-
-    .checklist-intro {
-      max-width: 720px;
-      margin: 0 auto 32px;
-      color: var(--cloud);
-      font-size: 17px;
-    }
-
-    .checklist-form {
-      max-width: 650px;
-      margin: 0 auto;
-    }
-
-    .checklist-fields {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-bottom: 14px;
-    }
-
-    .checklist-form label {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-
-    .checklist-form input[type="text"],
-    .checklist-form input[type="email"] {
-      width: 100%;
-      min-height: 50px;
-      padding: 13px 15px;
-      border: 2px solid transparent;
-      border-radius: 7px;
-      background: var(--white);
-      color: var(--ink);
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-size: 15px;
-    }
-
-    .checklist-form input:focus {
-      outline: 3px solid var(--gold);
-      outline-offset: 2px;
-    }
-
-    .checklist-submit {
-      min-height: 50px;
-      padding: 13px 24px;
-      background: var(--gold);
-      color: var(--ink);
-      border: 1px solid var(--gold);
-      border-radius: 7px;
-      font-family: 'Montserrat', Arial, sans-serif;
-      font-size: 15px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .checklist-submit:hover {
-      background: var(--gold-dark);
-      border-color: var(--gold-dark);
-    }
-
-    .checklist-permission {
-      max-width: 650px;
-      margin: 18px auto 0;
-      color: var(--cloud);
-      font-size: 12px;
-      line-height: 1.6;
-    }
-
-    .checklist-permission a {
-      color: var(--gold);
-    }
-
-    .mailchimp-bot-field {
-      position: absolute;
-      left: -5000px;
-    }
-
-    @media (max-width: 650px) {
-      .checklist-fields {
-        grid-template-columns: 1fr;
-      }
-
-      .checklist-submit {
-        width: 100%;
-      }
-    }
 
     /* =========================================
        PROJECTS
@@ -1051,6 +946,27 @@ section {
       outline-offset: 2px;
     }
 
+  
+    .project-outcomes {
+      background: var(--sage-light);
+      border-left: 3px solid var(--sage);
+      border-radius: 6px;
+      padding: 16px 18px;
+      margin: 0 0 20px;
+      color: var(--forest);
+      font-size: 14px;
+    }
+    .project-outcomes h4 {
+      font-size: 14px;
+      margin-bottom: 6px;
+    }
+    .project-outcomes ul {
+      padding-left: 20px;
+    }
+    .project-outcomes li + li {
+      margin-top: 5px;
+    }
+
   </style>
 
 </head>
@@ -1138,7 +1054,11 @@ section {
     automation, and AI.
   </p>
 
-  <a class="button" href="#services">
+  <a class="button" href="https://calendly.com/deannamcoffey/15min" target="_blank" rel="noopener noreferrer" aria-label="Schedule a free 15-minute call (opens in a new tab)">
+    Schedule a Free 15-Minute Call
+  </a>
+
+  <a class="button secondary" href="#services">
     Explore Services
   </a>
 
@@ -1334,89 +1254,45 @@ section {
 </section>
 
 
-<!-- =========================================
-     FREE AUTOMATION CHECKLIST
-========================================= -->
-
-<section class="checklist-section" id="automation-checklist">
-
-  <div class="checklist-container">
-
-    <div class="checklist-label">
-      FREE SMALL BUSINESS AUTOMATION CHECKLIST
+<!-- AUTOMATION SAVINGS CALCULATOR -->
+<section class="savings-section" id="automation-calculator" aria-labelledby="savings-heading">
+  <div class="savings-wrap">
+    <div class="savings-label">DISCOVER YOUR AUTOMATION POTENTIAL</div>
+    <h2 id="savings-heading">How Much Time Could Your Business Save?</h2>
+    <p>Small changes can make a big difference. Discover how automation could reduce your workload and free up valuable time.</p>
+    <div class="savings-fields">
+      <div class="savings-field">
+        <label for="savings-hours">Hours spent on repetitive tasks per employee, per week: <output id="savings-hours-value" for="savings-hours">10 hrs</output></label>
+        <input type="range" id="savings-hours" min="1" max="40" step="1" value="10">
+      </div>
+      <div class="savings-field">
+        <label for="savings-cost">Average hourly employee cost: <output id="savings-cost-value" for="savings-cost">$30</output></label>
+        <input type="range" id="savings-cost" min="10" max="100" step="5" value="30">
+      </div>
+      <div class="savings-field">
+        <label for="savings-employees">Number of employees performing these tasks: <output id="savings-employees-value" for="savings-employees">2</output></label>
+        <input type="range" id="savings-employees" min="1" max="25" step="1" value="2">
+      </div>
+      <div class="savings-field">
+        <label for="savings-reduction">Estimated reduction in manual work: <output id="savings-reduction-value" for="savings-reduction">50%</output></label>
+        <input type="range" id="savings-reduction" min="10" max="90" step="5" value="50">
+      </div>
     </div>
-
-    <h2>
-      5 Business Tasks You Can Automate This Week
-    </h2>
-
-    <p class="checklist-intro">
-      Discover simple ways to save time, reduce repetitive work,
-      and make your day-to-day business operations easier.
-    </p>
-
-    <form
-   action="https://gmail.us5.list-manage.com/subscribe/post?u=6a48904cdabf6d848b21da1eb&amp;id=fdd1ce1bc0&amp;f_id=006946edf0"
-      method="post"
-      class="checklist-form"
-      target="_blank"
-    >
-
-      <div class="checklist-fields">
-
-        <div>
-          <label for="mce-FNAME">First Name</label>
-          <input
-            type="text"
-            name="FNAME"
-            id="mce-FNAME"
-            placeholder="First name"
-            autocomplete="given-name"
-          >
-        </div>
-
-        <div>
-          <label for="mce-EMAIL">Email Address</label>
-          <input
-            type="email"
-            name="EMAIL"
-            id="mce-EMAIL"
-            placeholder="Email address"
-            autocomplete="email"
-            required
-          >
-        </div>
-
-      </div>
-
-      <div class="mailchimp-bot-field" aria-hidden="true">
-       <input
-  type="text"
-  name="b_6a48904cdabf6d848b21da1eb_fdd1ce1bc0"
-  tabindex="-1"
-  value=""
->
-      </div>
-
-      <button
-        type="submit"
-        name="subscribe"
-        class="checklist-submit"
-      >
-        Send Me the Free Checklist
-      </button>
-
-    </form>
-
-    <p class="checklist-permission">
-      By signing up, you'll receive the checklist and occasional
-      emails from Doe Farm Solutions. You can unsubscribe at any time.
-      See our <a href="privacy-policy.html">Privacy Policy</a>.
-    </p>
-
+    <h3>Your Potential Savings</h3>
+    <div class="savings-results" aria-live="polite" aria-atomic="true">
+      <div class="savings-result"><strong id="savings-weekly">10</strong><span>Hours saved weekly</span></div>
+      <div class="savings-result"><strong id="savings-annual-hours">520</strong><span>Hours saved annually</span></div>
+      <div class="savings-result"><strong id="savings-monthly">$1,300</strong><span>Monthly time value</span></div>
+      <div class="savings-result"><strong id="savings-annual">$15,600</strong><span>Annual time value</span></div>
+    </div>
+    <h3>Imagine what you could do with that time back.</h3>
+    <p>Let's find practical ways to simplify your operations and help your business grow.</p>
+    <a class="button" href="https://calendly.com/deannamcoffey/15min" target="_blank" rel="noopener noreferrer">Schedule a Free 15-Minute Call</a>
+    <p class="savings-note">Illustrative estimates assume 52 working weeks per year. Actual savings vary. Recovered labor time is not necessarily cash savings. Implementation and software costs are not included. Calculator inputs are not submitted or stored by this calculator.</p>
+    <noscript><p>Enable JavaScript to adjust the calculator. The figures above show an example.</p></noscript>
   </div>
-
 </section>
+
 
 <!-- =========================================
      PROJECTS
@@ -1458,6 +1334,14 @@ section {
         repetitive administrative work.
       </p>
 
+      <div class="project-outcomes">
+        <h4>Key Outcomes</h4>
+        <ul>
+          <li>Automatic routing to the appropriate team</li>
+          <li>Less manual coordination of onboarding handoffs</li>
+        </ul>
+      </div>
+
       <div class="tools">
         Make • Google Sheets • Gmail •
         Routing Logic • Process Improvement
@@ -1492,6 +1376,14 @@ section {
         for QuickBooks Online processing.
       </p>
 
+      <div class="project-outcomes">
+        <h4>Key Outcomes</h4>
+        <ul>
+          <li>Automated vendor validation</li>
+          <li>Exceptions flagged before approved data is prepared for processing</li>
+        </ul>
+      </div>
+
       <div class="tools">
         QuickBooks • Make • JSON • Gmail •
         Google Sheets • Webhooks
@@ -1525,6 +1417,14 @@ section {
         and triggers automated notifications through
         connected workflows.
       </p>
+
+      <div class="project-outcomes">
+        <h4>Key Outcomes</h4>
+        <ul>
+          <li>Automatic inventory updates</li>
+          <li>Low-stock notifications for timely review</li>
+        </ul>
+      </div>
 
       <div class="tools">
         Make • Webhooks • HTTP •
@@ -1561,6 +1461,14 @@ section {
         review and management.
       </p>
 
+      <div class="project-outcomes">
+        <h4>Key Outcomes</h4>
+        <ul>
+          <li>Recruiting emails converted into structured spreadsheet records</li>
+          <li>Less manual transcription of player information</li>
+        </ul>
+      </div>
+
       <div class="tools">
         Make • Gmail • Regex •
         Google Sheets • Apps Script
@@ -1593,6 +1501,14 @@ section {
         Google Sheets and sends clients daily email notifications
         with direct access to their updated prospect data.
       </p>
+
+      <div class="project-outcomes">
+        <h4>Key Outcomes</h4>
+        <ul>
+          <li>Automated daily prospect notifications</li>
+          <li>Direct access to updated prospect records</li>
+        </ul>
+      </div>
 
       <div class="tools">
         Google Sheets • Apps Script • Gmail •
@@ -1800,7 +1716,7 @@ section {
 
   <div class="contact-links">
 
-    <a href="#" id="email-link">
+    <a href="mailto:deanna@doefarmsolutions.com">
   Email Doe Farm Solutions
 </a>
 
@@ -1876,25 +1792,6 @@ section {
   </p>
 
 </footer>
-
-<!-- =========================================
-     EMAIL LINK
-========================================= -->
-
-<script>
-  const emailLink = document.getElementById('email-link');
-
-  if (emailLink) {
-    emailLink.addEventListener('click', function (event) {
-      event.preventDefault();
-
-      const user = 'deanna';
-      const domain = 'doefarmsolutions.com';
-
-      window.location.href = 'mailto:' + user + '@' + domain;
-    });
-  }
-</script>
 
 <!-- =========================================
      COOKIE BANNER
@@ -2111,6 +2008,29 @@ section {
     }
   );
 
+</script>
+
+<!-- AUTOMATION SAVINGS CALCULATOR SCRIPT -->
+<script>
+  (() => {
+    const get = id => document.getElementById('savings-' + id);
+    const keys = ['hours', 'cost', 'employees', 'reduction'];
+    const money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+    const number = new Intl.NumberFormat('en-US', { maximumFractionDigits: 1 });
+    function update() {
+      const [hours, cost, employees, reduction] = keys.map(key => Number(get(key).value));
+      const weekly = hours * employees * reduction / 100;
+      const annual = weekly * 52;
+      const labels = [hours + ' hrs', money.format(cost), String(employees), reduction + '%'];
+      keys.forEach((key, i) => { get(key + '-value').textContent = labels[i]; });
+      get('weekly').textContent = number.format(weekly);
+      get('annual-hours').textContent = number.format(annual);
+      get('monthly').textContent = money.format(annual * cost / 12);
+      get('annual').textContent = money.format(annual * cost);
+    }
+    keys.forEach(key => get(key).addEventListener('input', update));
+    update();
+  })();
 </script>
 
 </body>
